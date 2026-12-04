@@ -1,5 +1,5 @@
-2026-11-10 02:41:48,722 device=cuda:0 run=/root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa settings={'embedding_variant': 'integrated_shared_kv', 'bank_temperature': 0.3, 'bank_qk_norm_eps': 1e-08, 'week_interaction_rank': 16, 'gcn_adapter_rank': 16, 'gcn_adapter_lora_rank': 4, 'use_gcn_adapter_lora': True, 'seed': 42, 'gpuid': 0, 'num_workers': 4, 'normalize_x': False, 'normalization_scope': 'split', 'use_residual_norm': True, 'use_mae_loss': True, 'use_freq_loss': False, 'use_bank_ortho_loss': False, 'use_node_stability_loss': False, 'use_distillation_loss': False, 'lambda_mae': 1.0, 'lambda_freq': 0.005, 'lambda_bank_ortho': 0.0, 'lambda_u': 0, 'lambda_dist': 0, 'freq_remove_dc': True, 'ablate_v6_scale_head': False, 'ablate_v6_season': False, 'ablate_v6_time_features': False, 'ablate_v6_node_graph': False, 'learnable_node_graph_scale': True, 'steps_per_day': 288, 'pems_days': 31, 'train_rate': 0.6, 'val_rate': 0.2, 'test_rate': 0.2, 'val_test_mix': False, 'cache_data': True, 'data_process': True, 'init': True, 'train': True, 'use_lora': True, 'retrain_match_capacity': False, 'load_first_year': False, 'first_year_model_path': '', 'checkpoint_path': '', 'profile_v6_parts': False, 'profile_v6_epoch': -1, 'pred_dump': False, 'pred_dump_interval': 10, 'pred_dump_samples': 2, 'pred_dump_nodes': 5, 'pred_dump_plots': True, 'smoke': False, 'patience': 30, 'paral': 0, 'res_norm_eps': 1e-05, 'model': {'in_channel': 12, 'out_channel': 12, 'hidden_channel': 192}, 'begin_year': 0, 'end_year': 3, 'dropout': 0.0, 'lr': 0.005, 'batch_size': 128, 'epoch': 200, 'y_len': 12, 'x_len': 12, 'raw_data_path': 'data/CA-NodeShift/RawData/', 'save_data_path': 'cache/CA_NODE_SHIFT/', 'graph_path': 'data/CA-NodeShift/graph/', 'model_path': 'runs_integrated_shared_kv/raw/CA_NODE_SHIFT', 'season_rank': 24, 'gate_rank': 24, 'res_scale_clip': 2.0, 'node_graph_topk': 32, 'node_graph_scale': 1.0, 'standard_gcn_tcn_kernel_size': 3, 'standard_gcn_tcn_dilation': 1, 'lora_rank': 4, 'lora_mlp_layers': 3, 'trend_bank_size': 64, 'trend_future_layers': 3, 'method': 'PSRAG_REFINE_V6_STANDARD_GCN_DYN_FRETS_LORA_TREND_QKNORM_WEEK_SHARED_KV_GCN_ADAPTER_LORA', 'logname': 'PSRAG_INTEGRATED_SHARED_KV_CA_NODE_SHIFT', 'dataset': 'CA_NODE_SHIFT'}
-2026-11-10 02:41:48,722 embedding=integrated_shared_kv bank_retrieval=cosine_shared_key_value week_interaction=new_embeddings gcn_terminal_adapter=true adapter_annual_matrix_lora=true calendar=task_relative_phase; explicit natural weekday alignment is not changed
+2026-11-10 02:41:48,722 device=cuda:0 run=/root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa settings={'embedding_variant': 'dmra', 'bank_temperature': 0.3, 'bank_qk_norm_eps': 1e-08, 'week_interaction_rank': 16, 'gcn_adapter_rank': 16, 'gcn_adapter_lora_rank': 4, 'use_gcn_adapter_lora': True, 'seed': 42, 'gpuid': 0, 'num_workers': 4, 'normalize_x': False, 'normalization_scope': 'split', 'use_residual_norm': True, 'use_mae_loss': True, 'use_freq_loss': False, 'use_bank_ortho_loss': False, 'use_node_stability_loss': False, 'use_distillation_loss': False, 'lambda_mae': 1.0, 'lambda_freq': 0.005, 'lambda_bank_ortho': 0.0, 'lambda_u': 0, 'lambda_dist': 0, 'freq_remove_dc': True, 'ablate_v6_scale_head': False, 'ablate_v6_season': False, 'ablate_v6_time_features': False, 'ablate_v6_node_graph': False, 'learnable_node_graph_scale': True, 'steps_per_day': 288, 'pems_days': 31, 'train_rate': 0.6, 'val_rate': 0.2, 'test_rate': 0.2, 'val_test_mix': False, 'cache_data': True, 'data_process': True, 'init': True, 'train': True, 'use_lora': True, 'retrain_match_capacity': False, 'load_first_year': False, 'first_year_model_path': '', 'checkpoint_path': '', 'profile_v6_parts': False, 'profile_v6_epoch': -1, 'pred_dump': False, 'pred_dump_interval': 10, 'pred_dump_samples': 2, 'pred_dump_nodes': 5, 'pred_dump_plots': True, 'smoke': False, 'patience': 30, 'paral': 0, 'res_norm_eps': 1e-05, 'model': {'in_channel': 12, 'out_channel': 12, 'hidden_channel': 192}, 'begin_year': 0, 'end_year': 3, 'dropout': 0.0, 'lr': 0.005, 'batch_size': 128, 'epoch': 200, 'y_len': 12, 'x_len': 12, 'raw_data_path': 'data/CA-NodeShift/RawData/', 'save_data_path': 'cache/CA_NODE_SHIFT/', 'graph_path': 'data/CA-NodeShift/graph/', 'model_path': 'runs_dmra/raw/CA_NODE_SHIFT', 'season_rank': 24, 'gate_rank': 24, 'res_scale_clip': 2.0, 'node_graph_topk': 32, 'node_graph_scale': 1.0, 'standard_gcn_tcn_kernel_size': 3, 'standard_gcn_tcn_dilation': 1, 'lora_rank': 4, 'lora_mlp_layers': 3, 'trend_bank_size': 64, 'trend_future_layers': 3, 'method': 'DMRA', 'logname': 'DMRA_CA_NODE_SHIFT', 'dataset': 'CA_NODE_SHIFT'}
+2026-11-10 02:41:48,722 embedding=dmra bank_retrieval=cosine_pattern_bank week_interaction=new_embeddings gcn_terminal_adapter=true adapter_annual_matrix_lora=true calendar=task_relative_phase; explicit natural weekday alignment is not changed
 2026-11-10 02:41:48,914 task=0 nodes=128 samples={'train': 4987, 'val': 1646, 'test': 1647}
 2026-11-10 02:41:48,924 Total Parameters: 433228
 2026-11-10 02:41:48,924 Trainable Parameters: 433228
@@ -162,13 +162,13 @@
 2026-11-10 02:48:12,528 task=0 epoch=155 train=15.598623 val_mae=18.666170 loss_components={'mae': 15.598622542161207}
 2026-11-10 02:48:15,204 task=0 epoch=156 train=15.553750 val_mae=18.837647 loss_components={'mae': 15.553750209319286}
 2026-11-10 02:48:17,547 task=0 epoch=157 train=15.602498 val_mae=18.808675 loss_components={'mae': 15.602498445755396}
-2026-11-10 02:48:17,548 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/0/18.62988619.pkl
+2026-11-10 02:48:17,548 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/0/18.62988619.pkl
 2026-11-10 02:48:18,779 test task=0 prefix=3 {'MAE': 17.312894821166992, 'RMSE': 27.53849955098373, 'MAPE': 8.331559598445892}
 2026-11-10 02:48:18,779 test task=0 prefix=6 {'MAE': 18.028656005859375, 'RMSE': 28.737943293938503, 'MAPE': 8.62899050116539}
 2026-11-10 02:48:18,779 test task=0 prefix=12 {'MAE': 19.107322692871094, 'RMSE': 30.363831778506437, 'MAPE': 9.127158671617508}
 2026-11-10 02:48:18,779 test task=0 prefix=Avg {'MAE': 18.035472234090168, 'RMSE': 28.693238680183324, 'MAPE': 8.64428486675024}
 2026-11-10 02:48:19,266 task=1 nodes=256 samples={'train': 5160, 'val': 1704, 'test': 1704}
-2026-11-10 02:48:19,268 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/0/18.62988619.pkl
+2026-11-10 02:48:19,268 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/0/18.62988619.pkl
 2026-11-10 02:48:19,300 Total Parameters: 467316
 2026-11-10 02:48:19,300 Trainable Parameters: 135386
 2026-11-10 02:48:19,300 teacher=False residual_norm=True normalize_x=False normalization_scope=split lora_enabled=True lora_years=[1] retrain_match_capacity=False
@@ -296,13 +296,13 @@
 2026-11-10 02:53:38,946 task=1 epoch=121 train=12.049457 val_mae=13.350891 loss_components={'mae': 12.049456991800447}
 2026-11-10 02:53:41,509 task=1 epoch=122 train=12.043858 val_mae=13.345891 loss_components={'mae': 12.043857620983589}
 2026-11-10 02:53:44,104 task=1 epoch=123 train=12.041347 val_mae=13.372633 loss_components={'mae': 12.041347271058617}
-2026-11-10 02:53:44,104 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/1/13.33564625.pkl
+2026-11-10 02:53:44,104 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/1/13.33564625.pkl
 2026-11-10 02:53:46,903 test task=1 prefix=3 {'MAE': 13.169698715209961, 'RMSE': 21.475203297977252, 'MAPE': 11.200272291898727}
 2026-11-10 02:53:46,904 test task=1 prefix=6 {'MAE': 13.554758071899414, 'RMSE': 22.413334065803607, 'MAPE': 11.451875418424606}
 2026-11-10 02:53:46,904 test task=1 prefix=12 {'MAE': 14.305679321289062, 'RMSE': 24.082465590669518, 'MAPE': 11.946707963943481}
 2026-11-10 02:53:46,904 test task=1 prefix=Avg {'MAE': 13.609995524088541, 'RMSE': 22.503513451805517, 'MAPE': 11.485218442976475}
 2026-11-10 02:53:47,893 task=2 nodes=512 samples={'train': 5332, 'val': 1762, 'test': 1762}
-2026-11-10 02:53:47,894 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/1/13.33564625.pkl
+2026-11-10 02:53:47,894 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/1/13.33564625.pkl
 2026-11-10 02:53:47,952 Total Parameters: 525980
 2026-11-10 02:53:47,952 Trainable Parameters: 184538
 2026-11-10 02:53:47,952 teacher=False residual_norm=True normalize_x=False normalization_scope=split lora_enabled=True lora_years=[1, 2] retrain_match_capacity=False
@@ -492,13 +492,13 @@
 2026-11-10 03:02:49,059 task=2 epoch=183 train=15.765331 val_mae=17.202055 loss_components={'mae': 15.76533081417992}
 2026-11-10 03:02:51,980 task=2 epoch=184 train=15.756854 val_mae=17.182241 loss_components={'mae': 15.75685403460548}
 2026-11-10 03:02:54,854 task=2 epoch=185 train=15.753049 val_mae=17.202100 loss_components={'mae': 15.753049487159366}
-2026-11-10 03:02:54,855 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/2/17.16804668.pkl
+2026-11-10 03:02:54,855 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/2/17.16804668.pkl
 2026-11-10 03:03:00,094 test task=2 prefix=3 {'MAE': 17.208518981933594, 'RMSE': 27.673743143462044, 'MAPE': 10.15433669090271}
 2026-11-10 03:03:00,094 test task=2 prefix=6 {'MAE': 17.778549194335938, 'RMSE': 28.810917543989508, 'MAPE': 10.470812022686005}
 2026-11-10 03:03:00,094 test task=2 prefix=12 {'MAE': 18.663021087646484, 'RMSE': 30.461753002676875, 'MAPE': 10.999272018671036}
 2026-11-10 03:03:00,094 test task=2 prefix=Avg {'MAE': 17.794313589731853, 'RMSE': 28.80659627300541, 'MAPE': 10.489110027750334}
 2026-11-10 03:03:02,203 task=3 nodes=1024 samples={'train': 5332, 'val': 1762, 'test': 1762}
-2026-11-10 03:03:02,206 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/2/17.16804668.pkl
+2026-11-10 03:03:02,206 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/2/17.16804668.pkl
 2026-11-10 03:03:02,280 Total Parameters: 633796
 2026-11-10 03:03:02,281 Trainable Parameters: 282842
 2026-11-10 03:03:02,281 teacher=False residual_norm=True normalize_x=False normalization_scope=split lora_enabled=True lora_years=[1, 2, 3] retrain_match_capacity=False
@@ -537,9 +537,9 @@
 2026-11-10 03:05:31,390 task=3 epoch=32 train=15.893459 val_mae=20.921461 loss_components={'mae': 15.893458706992012}
 2026-11-10 03:05:35,845 task=3 epoch=33 train=15.877664 val_mae=21.002932 loss_components={'mae': 15.877664384387788}
 2026-11-10 03:05:40,376 task=3 epoch=34 train=15.866714 val_mae=21.073798 loss_components={'mae': 15.866714318593344}
-2026-11-10 03:05:40,377 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/3/19.04257529.pkl
+2026-11-10 03:05:40,377 [*] load from /root/autodl-tmp/autodl_psrag_trend/runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa/3/19.04257529.pkl
 2026-11-10 03:05:51,227 test task=3 prefix=3 {'MAE': 15.788202285766602, 'RMSE': 24.45636460169929, 'MAPE': 10.972562432289124}
 2026-11-10 03:05:51,227 test task=3 prefix=6 {'MAE': 16.414518356323242, 'RMSE': 25.52914976635471, 'MAPE': 11.397282034158707}
 2026-11-10 03:05:51,227 test task=3 prefix=12 {'MAE': 17.55854034423828, 'RMSE': 27.341922930030336, 'MAPE': 12.238980829715729}
 2026-11-10 03:05:51,227 test task=3 prefix=Avg {'MAE': 16.478041569391888, 'RMSE': 25.594151787648503, 'MAPE': 11.459815440078577}
-2026-11-10 03:05:51,313 COMPLETED {'dataset': 'CA_NODE_SHIFT', 'run': 'runs_integrated_shared_kv/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa', 'smoke': False, 'tasks': ['0', '1', '2', '3'], 'average': {'3': {'MAE': 15.869828701019287, 'RMSE': 25.28595264853058, 'MAPE': 10.164682753384113}, '6': {'MAE': 16.444120407104492, 'RMSE': 26.37283616752158, 'MAPE': 10.487239994108677}, '12': {'MAE': 17.40864086151123, 'RMSE': 28.06249332547079, 'MAPE': 11.078029870986938}, 'Avg': {'MAE': 16.479455729325615, 'RMSE': 26.39937504816069, 'MAPE': 10.519607194388907}}}
+2026-11-10 03:05:51,313 COMPLETED {'dataset': 'CA_NODE_SHIFT', 'run': 'runs_dmra/raw/CA_NODE_SHIFT/20261110_024148_seed42_933eaa', 'smoke': False, 'tasks': ['0', '1', '2', '3'], 'average': {'3': {'MAE': 15.869828701019287, 'RMSE': 25.28595264853058, 'MAPE': 10.164682753384113}, '6': {'MAE': 16.444120407104492, 'RMSE': 26.37283616752158, 'MAPE': 10.487239994108677}, '12': {'MAE': 17.40864086151123, 'RMSE': 28.06249332547079, 'MAPE': 11.078029870986938}, 'Avg': {'MAE': 16.479455729325615, 'RMSE': 26.39937504816069, 'MAPE': 10.519607194388907}}}

@@ -49,7 +49,7 @@ class PatternMemory(FlowPatternTrendExtractor):
 
 
 class DMRA(GraphAdapterBackbone):
-    """Continual forecaster with shared-key/value pattern memory and calendar-conditioned periodic memory."""
+    """Continual forecaster with pattern memory and calendar-conditioned periodic memory."""
 
     def __init__(self, args):
         rank = positive_rank(getattr(args, "week_interaction_rank", 16), "week_interaction_rank")
@@ -107,16 +107,16 @@ def embedding_architecture(args):
     adapter_rank = positive_rank(getattr(args,"gcn_adapter_lora_rank",4),"gcn_adapter_lora_rank")
     return dict(
         embedding_variant=VARIANT, embedding_design_version=1,
-        composition="qknorm_new_week_embeddings_shared_key_value_gcn_adapter_annual_lora",
+        composition="qknorm_new_week_embeddings_pattern_bank_gcn_adapter_annual_lora",
         bank_temperature=positive_number(getattr(args,"bank_temperature",.3),"bank_temperature"),
         bank_qk_norm_eps=positive_number(getattr(args,"bank_qk_norm_eps",1e-8),"bank_qk_norm_eps"),
         bank_temperature_trainable=False,
-        bank_retrieval="L2_query_and_shared_bank_Key_only_Value_unnormalized",
-        bank_shared_key_value_shape=[int(getattr(args,"trend_bank_size",64)),hidden],
+        bank_retrieval="L2_query_and_pattern_bank_keys_unnormalized_values",
+        pattern_bank_shape=[int(getattr(args,"trend_bank_size",64)),hidden],
         bank_key_value_tied=True, bank_key_is_parameter=False,
-        bank_initialization="original_shared_bank_preserve_rng",
-        bank_adaptation="same_shared_Key_Value_bank_trainable_every_task",
-        bank_orthogonality_target="shared_bank_used_for_both_Key_and_Value",
+        bank_initialization="original_pattern_bank_preserve_rng",
+        bank_adaptation="pattern_bank_trainable_every_task",
+        bank_orthogonality_target="pattern_bank_used_for_keys_and_values",
         week_interaction_rank=week,
         week_interaction_design="base_TOD_plus_DOW_plus_W_new_u_TOD_times_new_v_DOW",
         week_interaction_position="seasonal_time_features_only",

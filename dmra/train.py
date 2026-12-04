@@ -193,7 +193,7 @@ def run(config):
     args.methods = {args.method: model_class(args.embedding_variant)}
     (Path(args.path) / "config.json").write_text(json.dumps(config, indent=2) + "\n", encoding="utf-8")
     args.logger.info("device=%s run=%s settings=%s", args.device, args.path, config)
-    args.logger.info("embedding=%s bank_retrieval=cosine_shared_key_value week_interaction=new_embeddings gcn_terminal_adapter=true adapter_annual_matrix_lora=true calendar=task_relative_phase; explicit natural weekday alignment is not changed", args.embedding_variant)
+    args.logger.info("embedding=%s bank_retrieval=cosine_pattern_bank week_interaction=new_embeddings gcn_terminal_adapter=true adapter_annual_matrix_lora=true calendar=task_relative_phase; explicit natural weekday alignment is not changed", args.embedding_variant)
     results = {}
     args.graph_size_list = []
     for year in range(args.begin_year, args.end_year + 1):

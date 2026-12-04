@@ -41,7 +41,7 @@ bash run_baseline.sh all CA-S -1 42 --smoke --epochs 1
 bash run_forecast.sh all CA-S -1 42 --smoke --epochs 1
 ```
 
-Historical main-experiment logs are in [`logs/`](logs/). The repository contains no pretrained weights. Training selects the best validation checkpoint at each stage for use in the next stage.
+The [archived DMRA training logs](logs/runs_dmra/raw/) are grouped by dataset. The archive uses the current DMRA names for the original runs. The repository contains no pretrained weights. Training selects the best validation checkpoint at each stage for use in the next stage.
 
 PEMS and AIR follow the [EAC benchmarks](https://github.com/Onedean/EAC). The California streams are derived from [LargeST](https://github.com/liuxu77/LargeST).
 
